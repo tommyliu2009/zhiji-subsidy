@@ -1,6 +1,6 @@
 {
  "site": "智機補助王｜AI・無人機・機器人政府補助與標案網",
- "updated": "2026-12-28T03:05+08:00",
+ "updated": "2026-12-28T04:28+08:00",
  "stats": {
   "total": 329,
   "subsidy": 29,
@@ -148,7 +148,7 @@
    "amount": "",
    "summary": "補助發展AI Agent智慧服務代理人應用；115/9/21公告，DIGITAL+線上申請至10/20下午5時，不收紙本。",
    "target": "資服、軟體業者（須工商憑證）",
-   "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf",
+   "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168484&file=/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.htm",
    "updated": "2026-10-21",
    "basis": "補助公告",
    "source": "補助王資料庫"
@@ -7517,7 +7517,7 @@
   }
  ],
  "upstream": {
-  "subsidy": "2026-12-28 01:01",
+  "subsidy": "2026-12-28 04:01",
   "tender": "2026-12-28T02:52:32+08:00"
  }
 }

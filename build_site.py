@@ -185,6 +185,14 @@ def build():
     subs, sub_gen = load_subsidies()
     tends, tk_gen = load_tenders()
     items = subs + tends
+    # 官方連結若是公報附件檔，改連到同一公告的公報網頁版，避免站上出現檔案連結
+    URL_HTML = {
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf":
+            "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?metaid=168484&file=/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.htm",
+    }
+    for x in items:
+        if x.get("url") in URL_HTML:
+            x["url"] = URL_HTML[x["url"]]
     stats = {
         "total": len(items),
         "subsidy": len(subs),
