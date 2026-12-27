@@ -32,6 +32,9 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
 a{color:var(--brand2)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tabs a{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,.35)}
+.tabs a[aria-current="page"]{background:#fff;color:#0b3b8c}
 .hero{background:linear-gradient(135deg,#082a66 0%,#0b3b8c 55%,#1d6fe0 100%);color:#fff;padding:28px 16px 34px}
 .wrap{max-width:1180px;margin:0 auto}
 .hero h1{margin:0 0 6px;font-size:clamp(26px,4vw,40px);letter-spacing:.02em}
@@ -77,6 +80,8 @@ footer .ad{margin-top:10px;line-height:1.8}
 </head>
 <body>
 <header class="hero"><div class="wrap">
+  <nav class="tabs" aria-label="專區切換"><a href="./" aria-current="page">補助與標案查詢</a><a href="companies.html">無人機公司分析（2020–2026）</a></nav>
+
   <h1>智機補助王<small>AI・無人機・機器人政府補助與標案網</small></h1>
   <p>把 AI 人工智慧、無人機、機器人相關的政府補助與政府標案集中在同一頁，依主題、類型與狀態快速找到目前可以申請或投標的機會。</p>
   <div class="stats" aria-label="資料統計">
@@ -89,7 +94,7 @@ footer .ad{margin-top:10px;line-height:1.8}
     <div class="stat"><b>63</b><span>無人機</span></div>
     <div class="stat"><b>63</b><span>機器人</span></div>
   </div>
-  <div class="updated">最後更新：2026/12/28 01:26（台北時間）｜補助資料更新：2026-12-28 01:01｜標案資料更新：2026-12-25 18:40</div>
+  <div class="updated">最後更新：2026/12/28 03:05（台北時間）｜補助資料更新：2026-12-28 01:01｜標案資料更新：2026-12-28 02:52</div>
 </div></header>
 <main class="wrap">
   <section aria-labelledby="feat-h"><h2 id="feat-h">重點推薦：目前開放中</h2><div class="grid" id="feat"></div></section>

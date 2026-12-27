@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無人機公司分析（2020–2026）｜智機補助王</title>
+<meta name="description" content="智機補助王的無人機公司分析，整理 2020 至 2026 年公開的無人機政府標案決標與政府補助核定紀錄，可依公司、統編、機關與年份篩選，並查看各公司歷年明細與原始來源。">
+<link rel="canonical" href="https://web31.subsidyking.tw/companies.html">
+<meta name="theme-color" content="#0b3b8c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7374EDFKBH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7374EDFKBH');
+</script>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#14213d;--muted:#5b6780;--brand:#0b3b8c;--brand2:#1d6fe0;--line:#e2e8f2;--drone:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--brand2)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,#082a66 0%,#0b3b8c 55%,#1d6fe0 100%);color:#fff;padding:24px 16px 28px}
+.hero h1{margin:0 0 6px;font-size:clamp(24px,4vw,36px)}
+.hero p{margin:8px 0 0;opacity:.92;max-width:860px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tabs a{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,.35)}
+.tabs a[aria-current="page"]{background:#fff;color:#0b3b8c}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0}
+.kpi,.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.kpi{padding:12px}
+.kpi b{display:block;font-size:clamp(18px,2.4vw,26px);color:var(--brand)}
+.kpi span{color:var(--muted);font-size:13px}
+.charts{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+.panel{padding:14px;margin:12px 0}
+.panel h2{margin:0 0 8px;font-size:18px}
+svg{width:100%;height:auto;display:block}
+.filters{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:8px;margin:8px 0 12px}
+input,select{width:100%;padding:9px 10px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}
+.list{display:grid;gap:8px}
+.card{padding:12px 14px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.card:hover{border-color:#93c5fd}
+.card h3{margin:0 0 4px;font-size:17px}
+.meta{color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 12px}
+.tag{display:inline-block;background:#e6f4f1;color:#0f766e;border-radius:999px;padding:1px 8px;font-size:12px}
+.muted{color:var(--muted)}
+dialog{border:0;border-radius:16px;padding:0;width:min(920px,calc(100% - 20px));max-height:90vh}
+dialog::backdrop{background:rgba(15,23,42,.45)}
+.dlg{padding:16px}
+.dlg header{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.close{border:0;background:#e2e8f2;border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.detail-table{width:100%;border-collapse:collapse;font-size:14px}
+.detail-table th,.detail-table td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.notes li{margin:4px 0}
+footer{background:#0b1f45;color:#dbe4f5;padding:26px 16px;font-size:14px;margin-top:24px}
+footer .ad{margin-top:10px;line-height:1.8}
+@media (max-width:860px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .charts,.mini,.filters{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <nav class="tabs" aria-label="專區切換"><a href="./">補助與標案查詢</a><a href="companies.html" aria-current="page">無人機公司分析（2020–2026）</a></nav>
+  <h1>無人機公司分析（2020–2026）</h1>
+  <p>依公開的政府標案決標公告與政府補助核定名單，整理 2020 至 2026 年無人機相關得標與獲補助單位。金額只採用來源已揭露的數字。</p>
+</div></header>
+<main class="wrap">
+  <p id="status" class="muted">正在載入公司分析資料…</p>
+  <section class="kpis" id="kpis" aria-label="總覽"></section>
+  <section class="charts">
+    <div class="panel"><h2>2020–2026 年度趨勢</h2><div id="trend"></div><p class="muted">長條為當年決標金額，折線為決標件數。2026 年含截至資料整理日已公告的決標。</p></div>
+    <div class="panel"><h2>得標金額前 12 名</h2><div id="top"></div></div>
+  </section>
+  <section class="charts">
+    <div class="panel"><h2>主要機關類別決標金額</h2><div id="agency"></div></div>
+    <div class="panel"><h2>產業角色分布</h2><div id="roles"></div><p class="muted">角色依公司名稱與收錄題目關鍵字歸納，不是官方分類。</p></div>
+  </section>
+  <section class="panel">
+    <h2>公司與單位排行</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="搜尋公司名、統編、標案或補助題目、機關" aria-label="關鍵字搜尋">
+      <select id="qual" aria-label="資格類型"><option value="">全部資格</option><option>獲政府補助</option><option>政府標案得標</option><option>補助＋標案雙棲</option></select>
+      <select id="kind" aria-label="單位屬性"><option value="">全部單位</option><option>企業</option><option>學研法人</option><option>其他</option></select>
+      <select id="role" aria-label="產業角色"><option value="">全部角色</option></select>
+      <select id="year" aria-label="年份"><option value="">全部年份</option></select>
+    </div>
+    <div class="filters" style="grid-template-columns:1fr">
+      <select id="sort" aria-label="排序"><option value="amount">累計金額由高到低</option><option value="count">總案件數由多到少</option><option value="latest">最新年度</option></select>
+    </div>
+    <p id="count" class="muted"></p>
+    <div class="list" id="list"></div>
+    <p><button id="more" type="button">顯示更多</button></p>
+  </section>
+  <section class="panel" id="sources">
+    <h2>資料來源與涵蓋說明</h2>
+    <ul class="notes" id="notes"></ul>
+    <div id="unknown"></div>
+  </section>
+</main>
+<dialog id="dlg"><div class="dlg" id="dlgbody"></div></dialog>
+<footer><div class="wrap">
+  <div>維護：仁禾資訊管理</div>
+  <div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
+</div></footer>
+<script>
+(function(){
+  var DATA=null, shown=30;
+  var st={q:'',qual:'',kind:'',role:'',year:'',sort:'amount'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(n){if(n==null||n==='') return '公開資料未揭露金額'; return Number(n).toLocaleString('zh-TW')+' 元';}
+  function yi(n){n=Number(n)||0; if(n>=1e8) return (n/1e8).toLocaleString('zh-TW',{maximumFractionDigits:1})+' 億'; if(n>=1e4) return (n/1e4).toLocaleString('zh-TW',{maximumFractionDigits:0})+' 萬'; return n.toLocaleString('zh-TW');}
+  function svgBars(items, valueKey, labelKey, color){
+    var w=640, row=28, h=Math.max(40, items.length*row+10);
+    var max=Math.max.apply(null, items.map(function(x){return x[valueKey]||0;}).concat([1]));
+    var left=150;
+    var parts=['<svg viewBox="0 0 '+w+' '+h+'" role="img">'];
+    items.forEach(function(it,i){
+      var y=8+i*row;
+      var bw=Math.max(2, (w-left-90)*((it[valueKey]||0)/max));
+      parts.push('<text x="0" y="'+(y+15)+'" font-size="12" fill="#334155">'+esc(String(it[labelKey]).slice(0,12))+'</text>');
+      parts.push('<rect x="'+left+'" y="'+y+'" width="'+bw+'" height="16" rx="3" fill="'+color+'"></rect>');
+      parts.push('<text x="'+(left+bw+6)+'" y="'+(y+13)+'" font-size="11" fill="#475569">'+esc(yi(it[valueKey]))+'</text>');
+    });
+    parts.push('</svg>');
+    return parts.join('');
+  }
+  function trendChart(years){
+    var w=680,h=280,pad=42,base=230;
+    var maxA=Math.max.apply(null, years.map(function(y){return y.tender_amount;}).concat([1]));
+    var maxC=Math.max.apply(null, years.map(function(y){return y.tender_count;}).concat([1]));
+    var bw=46, gap=(w-pad*2)/years.length;
+    var parts=['<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="年度趨勢">'];
+    var pts=[];
+    years.forEach(function(y,i){
+      var x=pad+gap*i+gap/2;
+      var bh=(base-30)*(y.tender_amount/maxA);
+      parts.push('<rect x="'+(x-bw/2)+'" y="'+(base-bh)+'" width="'+bw+'" height="'+bh+'" rx="4" fill="#1d6fe0"></rect>');
+      parts.push('<text x="'+x+'" y="'+(base+18)+'" text-anchor="middle" font-size="12" fill="#334155">'+y.year+'</text>');
+      parts.push('<text x="'+x+'" y="'+(base-bh-6)+'" text-anchor="middle" font-size="10" fill="#1e3a8a">'+esc(yi(y.tender_amount))+'</text>');
+      var cy=base-(base-40)*(y.tender_count/maxC);
+      pts.push(x+','+cy);
+      parts.push('<circle cx="'+x+'" cy="'+cy+'" r="4" fill="#0f766e"></circle>');
+      parts.push('<text x="'+x+'" y="'+(cy-8)+'" text-anchor="middle" font-size="10" fill="#0f766e">'+y.tender_count+' 件</text>');
+    });
+    parts.push('<polyline fill="none" stroke="#0f766e" stroke-width="2" points="'+pts.join(' ')+'"></polyline>');
+    parts.push('</svg>');
+    return parts.join('');
+  }
+  function miniBars(yearly){
+    var years=[]; for(var y=2020;y<=2026;y++) years.push({year:y, amount:yearly[String(y)]||0});
+    return trendChart(years.map(function(y){return {year:y.year, tender_amount:y.amount, tender_count:0};}));
+  }
+  function companyAmount(c, year){
+    if(!year) return (c.tender_amount||0)+(c.subsidy_amount||0);
+    var a=0;
+    c.tenders.forEach(function(x){ if(String(x.year)===String(year) && x.amount) a+=x.amount; });
+    c.subsidies.forEach(function(x){ if(String(x.year)===String(year) && x.amount) a+=x.amount; });
+    return a;
+  }
+  function companyCount(c, year){
+    if(!year) return c.tender_count+c.subsidy_count;
+    return c.tenders.filter(function(x){return String(x.year)===String(year);}).length + c.subsidies.filter(function(x){return String(x.year)===String(year);}).length;
+  }
+  function match(c){
+    if(st.qual && c.qualification!==st.qual) return false;
+    if(st.kind && c.unit_kind!==st.kind) return false;
+    if(st.role && c.role!==st.role) return false;
+    if(st.year && companyCount(c, st.year)===0) return false;
+    if(st.q){
+      var blob=[c.name,c.tax_id,c.county,c.role].concat(c.tenders.map(function(x){return x.title+' '+x.agency;}), c.subsidies.map(function(x){return x.title+' '+x.agency+' '+(x.program||'');})).join(' ').toLowerCase();
+      if(blob.indexOf(st.q)<0) return false;
+    }
+    return true;
+  }
+  function renderList(){
+    var rows=DATA.companies.filter(match);
+    rows.sort(function(a,b){
+      if(st.sort==='count') return companyCount(b, st.year)-companyCount(a, st.year) || companyAmount(b, st.year)-companyAmount(a, st.year);
+      if(st.sort==='latest') return (b.latest_year||0)-(a.latest_year||0) || companyAmount(b, st.year)-companyAmount(a, st.year);
+      return companyAmount(b, st.year)-companyAmount(a, st.year) || companyCount(b, st.year)-companyCount(a, st.year);
+    });
+    document.getElementById('count').textContent='符合條件：'+rows.length+' 個單位';
+    document.getElementById('list').innerHTML=rows.slice(0,shown).map(function(c){
+      return '<button class="card" type="button" data-id="'+esc(c.id)+'"><h3>'+esc(c.name)+(c.ticker?' <span class="tag">'+esc(c.listing)+' '+esc(c.ticker)+'</span>':'')+'</h3><div class="meta"><span>'+esc(c.qualification)+'</span><span>'+esc(c.unit_kind)+'</span><span>'+esc(c.role)+'</span>'+(c.tax_id?'<span>統編 '+esc(c.tax_id)+'</span>':'')+'<span>標案 '+c.tender_count+' 件／'+esc(fmt(c.tender_amount))+'</span><span>補助 '+c.subsidy_count+' 件／'+esc(c.subsidy_amount?fmt(c.subsidy_amount):'未揭露或無金額')+'</span></div></button>';
+    }).join('') || '<div class="muted">沒有符合條件的單位。</div>';
+    var more=document.getElementById('more');
+    more.hidden=rows.length<=shown;
+    more.textContent='顯示更多（尚有 '+Math.max(0, rows.length-shown)+' 個）';
+  }
+  function openCompany(id){
+    var c=DATA.companies.find(function(x){return x.id===id;});
+    if(!c) return;
+    var rows=[];
+    c.tenders.forEach(function(x){rows.push(x);});
+    c.subsidies.forEach(function(x){rows.push(x);});
+    var body='<header><div><h2>'+esc(c.name)+'</h2><div class="meta"><span>'+esc(c.qualification)+'</span><span>'+esc(c.role)+'</span><span>'+esc(c.unit_kind)+'</span></div></div><button class="close" type="button" id="closeDlg">關閉</button></header>';
+    body+='<div class="mini"><div><p><b>統一編號</b> '+esc(c.tax_id||'公開資料未列統編')+'</p><p><b>資本額</b> '+esc(c.capital?fmt(c.capital):'公開資料未列')+'</p><p><b>設立年</b> '+esc(c.founded||'公開資料未列')+'</p><p><b>代表人</b> '+esc(c.representative||'公開資料未列')+'</p></div><div><p><b>登記縣市</b> '+esc(c.county||'公開資料未列')+'</p><p><b>公司狀態</b> '+esc(c.status||'公開資料未列')+'</p><p><b>上市櫃</b> '+esc(c.listing?(c.listing+' '+c.ticker):'未在上市、上櫃、興櫃或公開發行名冊核對到')+'</p><p><b>產業角色</b> '+esc(c.role)+'</p></div></div>';
+    body+='<p>'+esc(c.intro)+'</p>';
+    body+='<p>標案 '+c.tender_count+' 件，可統計得標金額 '+esc(fmt(c.tender_amount))+'；補助 '+c.subsidy_count+' 件，有揭露金額合計 '+esc(c.subsidy_amount?fmt(c.subsidy_amount):'公開資料未揭露金額')+'。</p>';
+    body+='<h3>2020–2026 歷年得標金額</h3>'+miniBars(c.yearly_tender_amount||{});
+    body+='<h3>常合作政府機關</h3><p>'+(c.top_agencies.length?c.top_agencies.map(function(a){return esc(a.name)+'（'+a.count+'）';}).join('、'):'沒有標案機關紀錄')+'</p>';
+    body+='<div class="filters"><select id="dkind"><option value="">全部類型</option><option>標案</option><option>補助</option></select><select id="dyear"><option value="">全部年份</option>'+[2020,2021,2022,2023,2024,2025,2026].map(function(y){return '<option>'+y+'</option>';}).join('')+'</select></div>';
+    body+='<div id="detailRows"></div>';
+    document.getElementById('dlgbody').innerHTML=body;
+    function draw(){
+      var k=document.getElementById('dkind').value, y=document.getElementById('dyear').value;
+      var list=rows.filter(function(x){return (!k||x.kind===k)&&(!y||String(x.year)===y);});
+      document.getElementById('detailRows').innerHTML='<table class="detail-table"><thead><tr><th>年份／日期</th><th>類型</th><th>題目</th><th>機關</th><th>金額</th><th>來源</th></tr></thead><tbody>'+list.map(function(x){
+        var amt=x.amount==null?(x.amount_note||'公開資料未揭露金額'):fmt(x.amount);
+        return '<tr><td>'+esc(x.date||x.year)+'</td><td>'+esc(x.kind)+'</td><td>'+esc(x.title)+(x.program?'<div class="muted">'+esc(x.program)+'</div>':'')+'</td><td>'+esc(x.agency)+'</td><td>'+esc(amt)+'</td><td>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">原始來源</a>':'')+'</td></tr>';
+      }).join('')+'</tbody></table>';
+    }
+    document.getElementById('dkind').onchange=draw;
+    document.getElementById('dyear').onchange=draw;
+    document.getElementById('closeDlg').onclick=function(){document.getElementById('dlg').close();};
+    draw();
+    document.getElementById('dlg').showModal();
+  }
+  function render(){
+    var k=DATA.kpi;
+    document.getElementById('status').textContent='資料區間 2020–2026。';
+    document.getElementById('kpis').innerHTML=[
+      ['資料區間','2020–2026'],
+      ['涵蓋公司／單位', k.entities+'（企業 '+k.companies+'、學研法人 '+k.research+'）'],
+      ['無人機決標件數', k.tender_count+' 件'],
+      ['可統計標案金額', fmt(k.tender_amount)],
+      ['公開補助件數', k.subsidy_count+' 件，揭露金額 '+k.subsidy_disclosed_count+' 件共 '+fmt(k.subsidy_amount)]
+    ].map(function(x){return '<div class="kpi"><b>'+esc(x[1])+'</b><span>'+esc(x[0])+'</span></div>';}).join('');
+    document.getElementById('trend').innerHTML=trendChart(DATA.years);
+    var top=DATA.companies.filter(function(c){return c.tender_amount>0;}).slice().sort(function(a,b){return b.tender_amount-a.tender_amount;}).slice(0,12).map(function(c){return {name:c.name, amount:c.tender_amount};});
+    document.getElementById('top').innerHTML=svgBars(top,'amount','name','#0f766e');
+    document.getElementById('agency').innerHTML=svgBars(DATA.agency_rank,'amount','name','#1d6fe0');
+    document.getElementById('roles').innerHTML=svgBars(DATA.role_dist,'count','name','#b45309');
+    var roles=[...new Set(DATA.companies.map(function(c){return c.role;}))].sort();
+    document.getElementById('role').innerHTML='<option value="">全部角色</option>'+roles.map(function(r){return '<option>'+esc(r)+'</option>';}).join('');
+    document.getElementById('year').innerHTML='<option value="">全部年份</option>'+[2020,2021,2022,2023,2024,2025,2026].map(function(y){return '<option>'+y+'</option>';}).join('');
+    document.getElementById('notes').innerHTML=DATA.notes.map(function(n){return '<li>'+esc(n)+'</li>';}).join('')+'<li>本次排除 '+DATA.excluded_count+' 件關鍵字命中但與航空無人機採購或服務無直接關係的決標案。</li>';
+    if(DATA.unknown_winner_cases.length){
+      document.getElementById('unknown').innerHTML='<h3>得標廠商未公開的決標案</h3><ul>'+DATA.unknown_winner_cases.map(function(x){return '<li>'+esc(x.date)+'｜'+esc(x.title)+'｜'+esc(x.agency)+'｜'+esc(fmt(x.amount))+'｜<a href="'+esc(x.url)+'" target="_blank" rel="noopener">原始公告</a></li>';}).join('')+'</ul>';
+    }
+    renderList();
+  }
+  ['q','qual','kind','role','year','sort'].forEach(function(id){
+    document.getElementById(id).addEventListener(id==='q'?'input':'change', function(ev){
+      st[id]=id==='q'?ev.target.value.trim().toLowerCase():ev.target.value;
+      shown=30; renderList();
+    });
+  });
+  document.getElementById('more').addEventListener('click', function(){shown+=30; renderList();});
+  document.getElementById('list').addEventListener('click', function(ev){
+    var btn=ev.target.closest('[data-id]');
+    if(btn) openCompany(btn.getAttribute('data-id'));
+  });
+  fetch('drone_companies.json').then(function(r){if(!r.ok) throw new Error('load'); return r.json();}).then(function(d){DATA=d; render();}).catch(function(){document.getElementById('status').textContent='公司分析資料載入失敗。';});
+})();
+</script>
+</body>
+</html>

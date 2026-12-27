@@ -256,7 +256,8 @@ def build():
     open(os.path.join(HERE, "robots.txt"), "w", encoding="utf-8").write(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
     open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f'  <url><loc>{BASE}</loc><lastmod>{NOW.strftime("%Y-%m-%d")}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n</urlset>\n')
+        f'  <url><loc>{BASE}</loc><lastmod>{NOW.strftime("%Y-%m-%d")}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n'
+        f'  <url><loc>{BASE}companies.html</loc><lastmod>{NOW.strftime("%Y-%m-%d")}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n</urlset>\n')
     open(os.path.join(HERE, "favicon.svg"), "w", encoding="utf-8").write(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b3b8c"/>'
         '<circle cx="32" cy="30" r="15" fill="none" stroke="#7dd3fc" stroke-width="4"/><circle cx="26" cy="28" r="3" fill="#fff"/>'
@@ -272,6 +273,7 @@ def build():
     for x in sorted([x for x in tends if x["status"] == "開放中"], key=lambda x: x["deadline"]):
         lines.append(f"- [{x['name']}]({x['url']})｜{'、'.join(x['tags'])}｜{x['org']}｜{x['summary']}")
     lines += ["", f"## 其他已截止標案", "", f"- 另收錄 {sum(1 for x in tends if x['status'] != '開放中')} 筆近期已截止或已決標的相關標案，詳見首頁列表。", "",
+              "## 無人機公司分析", "", f"- [無人機公司分析（2020–2026）]({BASE}companies.html)：整理 2020 至 2026 年公開的無人機政府標案決標與補助核定紀錄，可依公司查看歷年明細。", "",
               "## 維護", "", "維護：仁禾資訊管理", "仁禾資訊管理", "tommyliu2009@gmail.com", "Line 帳號: tommyliu2009", ""]
     open(os.path.join(HERE, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
     print(json.dumps(stats, ensure_ascii=False), "updated", updated)
@@ -310,6 +312,9 @@ TEMPLATE = r"""<!doctype html>
 *{box-sizing:border-box}
 body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
 a{color:var(--brand2)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.tabs a{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:700;border:1px solid rgba(255,255,255,.35)}
+.tabs a[aria-current="page"]{background:#fff;color:#0b3b8c}
 .hero{background:linear-gradient(135deg,#082a66 0%,#0b3b8c 55%,#1d6fe0 100%);color:#fff;padding:28px 16px 34px}
 .wrap{max-width:1180px;margin:0 auto}
 .hero h1{margin:0 0 6px;font-size:clamp(26px,4vw,40px);letter-spacing:.02em}
@@ -355,6 +360,8 @@ footer .ad{margin-top:10px;line-height:1.8}
 </head>
 <body>
 <header class="hero"><div class="wrap">
+  <nav class="tabs" aria-label="專區切換"><a href="./" aria-current="page">補助與標案查詢</a><a href="companies.html">無人機公司分析（2020–2026）</a></nav>
+
   <h1>智機補助王<small>AI・無人機・機器人政府補助與標案網</small></h1>
   <p>把 AI 人工智慧、無人機、機器人相關的政府補助與政府標案集中在同一頁，依主題、類型與狀態快速找到目前可以申請或投標的機會。</p>
   <div class="stats" aria-label="資料統計">
