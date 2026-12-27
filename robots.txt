@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web31.subsidyking.tw/sitemap.xml
