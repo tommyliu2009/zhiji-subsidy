@@ -32,7 +32,7 @@ for p in glob.glob("**/*", recursive=True):
             bad.append(f"{p}: {b}")
 for f in ("index.html", "companies.html"):
     t = open(f, encoding="utf-8").read()
-    for need in ("G-7374EDFKBH", "仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009", "維護：仁禾資訊管理"):
+    for need in ("G-7374EDFKBH", '仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009', "維護：仁禾資訊管理"):
         if need not in t:
             bad.append(f"{f}: 缺少 {need}")
 if bad:

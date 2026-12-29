@@ -25,7 +25,7 @@ for p in files:
 idx = open(os.path.join(d, "index.html"), encoding="utf-8").read()
 if "G-7374EDFKBH" not in idx:
     errs.append("index.html: 缺少 GA4 G-7374EDFKBH")
-if "仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009" not in idx:
+if '仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009' not in idx:
     errs.append("index.html: 缺少仁禾三行純文字廣告")
 if "維護：仁禾資訊管理" not in idx:
     errs.append("index.html: 缺少「維護：仁禾資訊管理」")
