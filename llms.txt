@@ -1,9 +1,9 @@
 # 智機補助王｜AI・無人機・機器人政府補助與標案網
 
-> 智機補助王整理 AI 人工智慧、無人機、機器人相關的政府補助與政府標案，目前收錄 342 筆（政府補助 29 筆、政府標案 313 筆），可依主題、類型、狀態與關鍵字即時篩選，並附官方公告連結。
+> 智機補助王整理 AI 人工智慧、無人機、機器人相關的政府補助與政府標案，目前收錄 343 筆（政府補助 23 筆、政府標案 320 筆），可依主題、類型、狀態與關鍵字即時篩選，並附官方公告連結。
 
 - 網址：https://web31.subsidyking.tw/
-- 最後更新：2026/12/31 05:37（台北時間）
+- 最後更新：2027/01/01 05:43（台北時間）
 - 資料來源：補助王資料庫、標案王近 90 天標案資料，以及經官方公告頁核實補入的無人機與機器人補助。
 - 日期以民國年表示；實際資格、金額與期限以各主管機關官方公告為準。
 
@@ -22,46 +22,42 @@
 - [國家發展委員會促進5G及人工智慧導入智慧城鄉物聯網創新應用補助辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030322)｜AI｜常態性/依公告｜截止：依公告｜國家發展委員會｜國家發展委員會為推動亞洲．矽谷計畫，得以補助方式鼓勵5G、人工智慧結合物聯網（AIoT）之智慧城鄉示範應用，加速數位經濟發展
 - [國家科學及技術委員會補助人工智慧創新研究中心專案計畫作業要點](https://law.nstc.gov.tw/LawContent.aspx?id=GL000277)｜AI｜常態性/依公告｜截止：依公告｜國家科學及技術委員會｜國家科學及技術委員會為營造創新人工智慧(Artificialintelligence,AI)生態體系，打造國際級AI創新研究中心，以達成研發尖端技術、培養領導人才、提升研發成果商業化之潛力、衍生AI…
 - [臺中市智慧機械軟體與AI軟體研發補助計畫](https://law.taichung.gov.tw/LawContent.aspx?id=GL003471)｜AI｜常態性/依公告｜截止：依公告｜臺中市政府經濟發展局｜臺中市政府經濟發展局依本法規辦理之補助措施；資格、金額與受理期間依法規條文及主管機關公告。
-- [115年度桃園市地方型SBIR（地方產業創新研發推動計畫）](https://invest.tycg.gov.tw/cp.aspx?n=848)｜AI｜已截止｜截止：115/6/1｜桃園市政府經濟發展局｜115年度6/1中午12時截止，單一最高100萬、共同200萬；鼓勵AI應用、智慧製造、低碳。116年度尚未公告。
-- [115年度新竹縣地方型SBIR（地方產業創新研發推動計畫）](https://hchg-sbir.org/2026/05/15/115%e5%b9%b4%e5%ba%a6%e6%96%b0%e7%ab%b9%e7%b8%a3%e5%9c%b0%e6%96%b9%e5%9e%8bsbir%e6%ad%a3%e5%bc%8f%e5%85%ac%e5%91%8a-%e6%9c%80%e9%ab%98%e8%a3%9c%e5%8a%a9100%e8%90%ac/)｜AI｜已截止｜截止：115/7/1｜新竹縣政府產業發展處｜115年度5/15公告、7/1截止，全面線上申請，每家最高100萬；聚焦AI、低碳、生醫、精緻農業、文創觀光。
-- [115年度中小微企業AI創新應用輔導計畫－國際鏈結（美國）](https://www.sme.gov.tw/article-tw-2275-14728)｜AI、無人機｜已截止｜截止：115/7/23｜經濟部中小及新創企業署｜擇優8家赴美媒合、顧問諮詢、實地考察與POC輔導（出國費用自付，屬輔導非現金補助）；7/23下午5時截止。
-- [115年AI創新服務研發補助計畫（DIGITAL+主題型）](https://moda.gov.tw/ADI/news/events/20044)｜AI｜已截止｜截止：115/7/24｜數位發展部數位產業署｜AI創新應用服務上限500萬、AI Agent整合服務上限2,000萬；6/25公告，DIGITAL+線上申請至7/24下午5時，已截止。
 - [提升商業服務業營運效能強化韌性計畫－單店導入方案上架第三梯](https://www.smebiz.org.tw/news.php?nid=254)｜AI｜已截止｜截止：115/10/20｜經濟部商業發展署｜服務提供者申請將AI或智慧轉型方案上架，供店家選用；第三梯10/1至10/20下午5時止，線上送件，已截止。第四梯暫定116/2/15–3/10，實際梯次與時間以官方公告為準。
-- [115年AI領航智慧服務代理人推動計畫（DIGITAL+主題型）](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.htm)｜AI｜已截止｜截止：115/10/20｜數位發展部數位產業署｜補助發展AI Agent智慧服務代理人應用；115/9/21公告，DIGITAL+線上申請至10/20下午5時，不收紙本。
 - [115-116年度口腔癌人工智慧工具推動計畫](https://www.mohw.gov.tw/cp-18-88142-1.html)｜AI｜已截止｜截止：115/10/22｜衛生福利部｜補助醫院就既有口腔癌AI成果精進、驗證與臨床實證；每案上限250萬、至多3案；計畫書一式8份於115/10/22前送達（收文為準）。
 - [雲市集工業館－AI工具庫點數補助](https://keid.nat.gov.tw/cloud/Web/news_in.aspx?ListGuid=d6ad9b40-a6bb-1a57-adbc-90dba8297221)｜AI｜已截止｜截止：115/10/30｜經濟部產業發展署｜每家最高15萬點折抵AI方案費用至多一半；點數已分配完畢，如有名額釋出依送件順序遞補。
 - [服務型智慧機器人虛擬場景建置及示範擴散補助計畫](https://moda.gov.tw/ADI/news/bulletin-board/21168)｜機器人｜已截止｜截止：115/11/6｜數位發展部數位產業署｜協助產業發展服務型智慧機器人虛擬場景應用與功能實證示範，申請案擇一應用領域（醫療、長照、物流、巡檢）；補助比例不超過全案總經費50%，補助經費以新臺幣2,000萬元為上限。受理至115年11月6日中午12時截止。
 - [海洋委員會116年度海洋科技專案計畫](https://www.oac.gov.tw/ch/home.jsp?id=665&parentpath=0,660&mcustomize=bulletin_view.jsp&dataserno=202610120001)｜AI｜已截止｜截止：115/11/16｜海洋委員會｜補助智慧海洋監偵與AI、水面/水下載具、水下觀測通訊、污染防治生態保育、資源永續循環等研發；每案上限500萬元；至115/11/16於海洋領域補助案入口網線上申請。
 - [116年度無人機農業創新應用業界參與計畫](https://www.moa.gov.tw/theme_data.php?theme=publication&id=9942)｜無人機｜已截止｜截止：115/11/16｜農業部｜鼓勵業者針對農用無人機進行多元技術創新與應用，以大範圍動植物監測、智慧噴灑與防疫、災害預警與應變、物流作業四大應用情境為推動重點；政府補助款不得超過計畫總經費50%。受理時間自公告日起至115年11月16日止。
 - [提升產業競爭力－研發轉型支持個案補助](https://keid.nat.gov.tw/citdweb/Web/RDBC_About.aspx)｜AI｜已截止｜截止：115/11/30｜經濟部產業發展署｜每案上限500萬元、不超過總經費50%；AI、IoT、智慧製造、綠色技術等皆可，與國內資服業合作AI優先。經費用罄提前截止。
-- [新竹市115年度AI領航青年數位工具補助](https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null)｜AI｜已截止｜截止：115/11/30｜新竹市政府（青年發展中心）｜補助青年購買非中國廠商AI軟體（如ChatGPT、Canva AI、Copilot）50%、上限3,000元；特定對象90%、上限6,000元；購買期至10/31，申請至11/30或經費用罄。
 - [116年度企業跨域研發補助（深科技驅動中小企業跨域創新計畫）](https://sbir.sme.gov.tw/news/main_content?id=12468&s=index)｜AI｜已截止｜截止：115/12/7｜經濟部中小及新創企業署｜鼓勵中小企業籌組跨域研發聯盟，主軸含代理式AI、永續AI、物理AI；每案最高900萬、補助不逾總經費50%；線上申請至115/12/7 17:30。
 - [116年度智慧機器人產業高階人才培訓計畫](https://www.nstc.gov.tw/folksonomy/rfpDetail/bfaf771e-087b-4ccb-b917-fc597b95d072?l=ch)｜機器人｜已截止｜截止：115/12/24｜國家科學及技術委員會產學及園區業務處｜遴選國內學研機構擔任培訓單位，為有意投入智慧機器人產業的碩博士人才提供1個月產業導向密集課程，並提供就業媒合與在職輔導；補助培訓單位每名高階人才培訓費用新臺幣23萬元。徵求期間115年12月4日至115年12月24日。
 - [中小微企業數位轉型計畫－數位工具導入](https://www.support.sme.gov.tw/cloudsme/web/index.php)｜AI｜已截止｜截止：額滿為止｜經濟部中小及新創企業署｜完成數位能力評量後媒合POS、會員、庫存、行銷或生成式AI工具，政府全額支應3至6個月使用費；資源用罄提前截止。
 
 ## 政府標案（招標中）
 
-- [116年度AI技術運用於海域污染辨識計畫](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261218&fn=TIQ-3-71202785.xml)｜AI｜海洋委員會海洋保育署｜公告日 115/12/18；截止投標 115/12/31；預算金額 8,500,000 元；招標中。
-- [小型水下懸停式自主無人載具一批](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=TIQ-1-71203546.xml)｜無人機｜國家海洋研究院｜公告日 115/12/21；截止投標 115/12/31；預算金額 18,000,000 元；招標中。
 - [深海工作型水下遙控無人載具](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261218&fn=TIQ-1-71202053.xml)｜無人機｜國家海洋研究院｜公告日 115/12/18；截止投標 116/1/4；預算金額 3.78 億元；招標中。
 - [115年度高雄大南方AI智慧交通–車流引導決策AI化委託服務案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261209&fn=TIQ-3-71190313.xml)｜AI｜高雄市政府交通局｜公告日 115/12/9；截止投標 116/1/4；預算金額 21,250,000 元；招標中。
 - [攜帶式空拍無人機2套](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=TIQ-1-71200639.xml)｜無人機｜台灣電力股份有限公司第三核能發電廠｜公告日 115/12/17；截止投標 116/1/4；預算金額 2,730,000 元；招標中。
 - [糖尿病視網膜病變AI輔助診斷軟體授權使用案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261230&fn=TIQ-11-71209785.xml)｜AI｜國防部軍醫局｜公告日 115/12/30；截止投標 116/1/4；預算金額 780,000 元；招標中。
 - [桌上型AI電腦乙台](https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDMzMDI)｜AI｜國家災害防救科技中心｜公告日 115/12/30；截止投標 116/1/4；預算金額 199,500 元；招標中。
-- [鐵道AI生態系基礎軟硬體建置](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261221&fn=TIQ-1-71203674.xml)｜AI｜交通部鐵道局｜公告日 115/12/21；截止投標 116/1/4；預算金額 35,966,000 元；招標中。
 - [「116年Google AI Pro for Education 授權」採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261222&fn=TIQ-1-71204372.xml)｜AI｜中央研究院｜公告日 115/12/22；截止投標 116/1/4；預算金額 10,845,500 元；招標中。
 - [AI創意學習教室設備及裝修採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-11-71207472.xml)｜AI｜國立基隆高級中學｜公告日 115/12/28；截止投標 116/1/4；預算金額 370,000 元；招標中。
 - [115學年度科技輔助自主學習暨強化數位教學推動計畫機器人實驗室設備採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261229&fn=TIQ-12-71208284.xml)｜機器人｜國立北門高級中學｜公告日 115/12/29；截止投標 116/1/4；預算金額 900,000 元；招標中。
+- [116年度遙控無人機14部責任保險](https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDQ4ODI)｜無人機｜南投縣政府消防局｜公告日 115/12/31；截止投標 116/1/4；預算金額 170,000 元；招標中。
 - [外科機器人手術系統使用耗材等58項單價開口契約](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208202.xml)｜機器人｜臺中榮民總醫院｜公告日 115/12/28；截止投標 116/1/5；預算金額 3 億元；招標中。
 - [外科機器人手術系統使用耗材等5項單價開口契約](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208219.xml)｜機器人｜臺中榮民總醫院｜公告日 115/12/28；截止投標 116/1/5；預算金額 43,219,000 元；招標中。
 - [116年度桃園市機動車輛排氣管改裝污染稽查與AI科技噪音管制維護計畫](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261204&fn=TIQ-1-71187300.xml)｜AI｜桃園市政府工務局｜公告日 115/12/4；截止投標 116/1/5；預算金額 35,700,000 元；招標中。
+- [管理學院AI工作站採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-1-71211511.xml)｜AI｜國立臺北科技大學｜公告日 115/12/31；截止投標 116/1/5；預算金額 4,945,500 元；招標中。
+- [AI伺服器一台](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-1-71211685.xml)｜AI｜國立臺北教育大學｜公告日 115/12/31；截止投標 116/1/5；預算金額 8,800,000 元；招標中。
 - [116年度地籍圖重測區加密控制測量、圖根測量及無人機航拍正射影像製作採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261215&fn=TIQ-11-71198139.xml)｜無人機｜雲林縣斗六地政事務所｜公告日 115/12/15；截止投標 116/1/5；預算金額 1,000,000 元；招標中。
 - [116年度雲林縣政府「AI可信引用客服系統」採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-12-71201642.xml)｜AI｜雲林縣政府｜公告日 115/12/28；截止投標 116/1/5；預算金額 1,000,000 元；招標中。
+- [鐵道AI生態系基礎軟硬體建置](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-2-71203674.xml)｜AI｜交通部鐵道局｜公告日 115/12/31；截止投標 116/1/5；預算金額 35,966,000 元；招標中。
 - [AI工作站](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=TIQ-1-71207469.xml)｜AI｜國立臺中科技大學｜公告日 115/12/24；截止投標 116/1/5；預算金額 1,750,000 元；招標中。
 - [115年度兒少傷勢人工智慧辨識輔助工具](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=TIQ-3-71206529.xml)｜AI｜衛生福利部｜公告日 115/12/24；截止投標 116/1/5；預算金額 8,310,000 元；招標中。
 - [AI智慧服務系統建置案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=TIQ-3-71207351.xml)｜AI｜臺北市政府公務人員訓練處｜公告日 115/12/24；截止投標 116/1/5；預算金額 4,700,000 元；招標中。
 - [AI相關軟硬體設備乙批](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=TIQ-1-71205632.xml)｜AI｜台南家專學校財團法人台南應用科技大學｜公告日 115/12/23；截止投標 116/1/6；預算金額 1,980,000 元；招標中。
 - [地端 AI 核心算力主機暨應變工作站建置](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261224&fn=TIQ-1-71206500.xml)｜AI｜農金資訊股份有限公司｜公告日 115/12/24；截止投標 116/1/6；預算金額 3,000,000 元；招標中。
+- [機器人教室高架地板更新汰換工程](https://web.pcc.gov.tw/tps/QueryTender/query/searchTenderDetail?pkPmsMain=NzE0NDI2ODc)｜機器人｜臺中市立中山國民中學｜公告日 115/12/31；截止投標 116/1/6；預算金額 571,000 元；招標中。
 - [引入無人機鐵塔巡檢採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261214&fn=TIQ-1-71195082.xml)｜無人機｜內政部警政署警察通訊所｜公告日 115/12/14；截止投標 116/1/7；預算金額 29,372,000 元；招標中。
 - [多功能水下偵查無人機載具暨艦艇之多物理場模擬與智慧勤務教學模組所需軟硬體設備](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261230&fn=TIQ-1-71210490.xml)｜無人機｜中央警察大學｜公告日 115/12/30；截止投標 116/1/7；預算金額 4,912,000 元；招標中。
 - [「桃園AI科技客語學習工具優化」資訊服務採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-3-71208410.xml)｜AI｜桃園市政府客家事務局｜公告日 115/12/28；截止投標 116/1/7；預算金額 4,000,000 元；招標中。
@@ -74,14 +70,19 @@
 - [AI工作站電腦及AI推論工作站採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261229&fn=TIQ-1-71209425.xml)｜AI｜彰化縣警察局｜公告日 115/12/29；截止投標 116/1/11；預算金額 2,500,000 元；招標中。
 - [116-117年環境專業訓練優化計畫—AI智慧評量與跨域培力](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261229&fn=TIQ-3-71208895.xml)｜AI｜國家環境研究院｜公告日 115/12/29；截止投標 116/1/11；預算金額 9,000,000 元；招標中。
 - [2027FIRST機器人競賽荷蘭區域賽見學計畫](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261230&fn=TIQ-3-71210060.xml)｜機器人｜新北市立安康高級中學｜公告日 115/12/30；截止投標 116/1/11；預算金額 2,816,000 元；招標中。
+- [116年臺中市建築物公共安全資訊管理系統暨人工智慧輔助平台計畫案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-3-71211162.xml)｜AI｜臺中市政府都市發展局｜公告日 115/12/31；截止投標 116/1/11；預算金額 5,760,000 元；招標中。
 - [建置AI語⾳總機協勤系統](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261214&fn=TIQ-1-71195286.xml)｜AI｜內政部警政署警察通訊所｜公告日 115/12/14；截止投標 116/1/12；預算金額 13,065,000 元；招標中。
 - [115年度「偏遠地區無人機醫療物資運送及災害應變航線暨管理資訊平台建置計畫」](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261229&fn=TIQ-4-71207167.xml)｜無人機｜衛生福利部｜公告日 115/12/29；截止投標 116/1/12；預算金額 19,000,000 元；招標中。
 - [雲科大學校園周邊(龍潭路)AI智慧交通系統建置](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-1-71208643.xml)｜AI｜雲林縣政府｜公告日 115/12/28；截止投標 116/1/12；預算金額 11,681,400 元；招標中。
 - [生成式AI輔助中小微型營造工程風險評估應用之探討](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261230&fn=TIQ-3-71210790.xml)｜AI｜勞動部勞動及職業安全衛生研究所｜公告日 115/12/30；截止投標 116/1/12；預算金額 1,504,000 元；招標中。
+- [BIM-BEMS智慧建築能源管理AI雲端平台整合系統](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-1-71211137.xml)｜AI｜中國科技大學｜公告日 115/12/31；截止投標 116/1/12；預算金額 2,400,000 元；招標中。
 - [116年度行政電腦、周邊設備、會議系統、網頁維護暨虛擬化、AI伺服器軟體授權與管理委外服務採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261228&fn=TIQ-3-71208041.xml)｜AI｜臺北市政府消防局｜公告日 115/12/28；截止投標 116/1/14；預算金額 11,222,508 元；招標中。
 - [AI 運算設備採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261229&fn=TIQ-1-71208957.xml)｜AI｜國立中山大學｜公告日 115/12/29；截止投標 116/1/14；預算金額 6,240,000 元；招標中。
 - [沉浸式無人機等5項](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261214&fn=TIQ-1-71195150.xml)｜無人機｜國防部｜公告日 115/12/14；截止投標 116/1/15；預算金額 321.94 億元；招標中。
+- [116年度臺北市政府教育局Google Workspace for Education及Google AI Pro for Edu-cation授權採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-3-71211830.xml)｜AI｜臺北市立第一女子高級中學｜公告日 115/12/31；截止投標 116/1/18；預算金額 15,747,700 元；招標中。
 - [人工智慧應用於網路新聞之影響與政策研析計畫委託研究採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261230&fn=TIQ-3-71210368.xml)｜AI｜國家通訊傳播委員會｜公告日 115/12/30；截止投標 116/1/19；預算金額 2,800,000 元；招標中。
+- [116-117年度「AI智慧商務產業人才培訓據點」](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-3-71211307.xml)｜AI｜勞動部勞動力發展署高屏澎東分署｜公告日 115/12/31；截止投標 116/1/20；預算金額 17,812,323 元；招標中。
+- [116年度「AI算力中心BOO案履約管理顧問服務」](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261231&fn=TIQ-3-71210815.xml)｜AI｜數位發展部｜公告日 115/12/31；截止投標 116/1/20；預算金額 13,000,000 元；招標中。
 - [「AI晶片抗輻射研發環境建構」委託研究計畫勞務採購案](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261217&fn=TIQ-3-71200239.xml)｜AI｜核能安全委員會｜公告日 115/12/17；截止投標 116/1/25；預算金額 67,200,000 元；招標中。
 - [116年健全廢棄物稽查專精能力及AI監控專業跨域計畫](https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261223&fn=TIQ-3-71205346.xml)｜AI｜高雄市政府環境保護局｜公告日 115/12/23；截止投標 116/1/25；預算金額 9,960,000 元；招標中。
 
